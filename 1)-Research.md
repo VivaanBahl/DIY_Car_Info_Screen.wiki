@@ -7,3 +7,4 @@ Here is an ongoing list of websites where I found information relevant to the pr
 - [FreeRTOS](https://freertos.org/index.html)
 - [Flashing FreeRTOS onto an RPi](https://github.com/Forty-Tw0/RaspberryPi-FreeRTOS)
 - [Controlling Vehicles via OBD-II](https://mechanics.stackexchange.com/questions/15099/can-obd-ii-be-used-to-control-the-vehicle)
+- [Faking COM Ports (so that we can reverse engineer the Windows app)](http://com0com.sourceforge.net/)
